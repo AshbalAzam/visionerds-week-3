@@ -46,7 +46,9 @@ while True:
 
     context = "\n".join([doc.page_content for doc in result])
 
-    system_prompt = """Give a concise answer to the question based on the following context: {context}Conversation so far:"""
+    system_prompt = """Give a concise answer to the question based on the following context: {context}
+Conversation so far:
+"""
 
     temp_chat = raw_chat.copy()
     temp_chat.append({"role": "system", "content": system_prompt})
